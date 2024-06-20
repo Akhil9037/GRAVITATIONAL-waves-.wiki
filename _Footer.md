@@ -1,7 +1,10 @@
 Tasks
 
-i) Get Miller Eccentric waveform via Python
+i) SN : Get Miller Eccentric waveform via Python
 
-ii) Install Pycbc successfully
+   AK :
 
+ii) SN: Install Pycbc successfully
+ 
+   AK: Error
 iii) Understand Bayesian Analysis in Miller paper
