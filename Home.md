@@ -2,7 +2,7 @@
 
 To learn the basics of GW astronomy : 
 
-* [Waveform modelling basics](https://github.com/Akhil9037/GRAVITATIONAL-waves-/wiki/_Sidebar/_edit)
+* Waveform modelling basics
 * GW Data-Analysis
 * Eccentricity
 
